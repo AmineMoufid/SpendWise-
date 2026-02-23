@@ -1,0 +1,13 @@
+# Backend service
+apiVersion: v1
+kind: Service
+metadata:
+  name: spendwise-api-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: spendwise-api
+  ports:
+    - port: 80
+      targetPort: 80
+

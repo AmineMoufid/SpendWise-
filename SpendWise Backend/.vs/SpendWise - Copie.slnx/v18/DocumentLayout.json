@@ -1,0 +1,328 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-deployment.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-deployment.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Tests\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-service.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-service.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.API\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Infrastructure\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Infrastructure\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Services\\AuthServiceTests.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Tests\\Services\\AuthServiceTests.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Interfaces\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Application\\Interfaces\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Application\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Controllers\\BudgetControllerTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Tests\\Controllers\\BudgetControllerTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Enums\\BudgetType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Domain\\Enums\\BudgetType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\BudgetItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Domain\\Entities\\BudgetItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\UserDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Application\\DTOs\\UserDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\BudgetItemDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.Application\\DTOs\\BudgetItemDTOs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\BudgetController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.API\\Controllers\\BudgetController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SpendWise.API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "backend-deployment.yaml",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-deployment.yaml",
+              "RelativeDocumentMoniker": "backend-deployment.yaml",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-deployment.yaml",
+              "RelativeToolTip": "backend-deployment.yaml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-17T21:09:08.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "backend-service.yaml",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-service.yaml",
+              "RelativeDocumentMoniker": "backend-service.yaml",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\backend-service.yaml",
+              "RelativeToolTip": "backend-service.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-17T21:08:58.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Program.cs",
+              "RelativeDocumentMoniker": "SpendWise.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Program.cs",
+              "RelativeToolTip": "SpendWise.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:16:14.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SpendWise.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SpendWise.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAowCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:15:34.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SpendWise.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\appsettings.json",
+              "RelativeToolTip": "SpendWise.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-17T15:49:10.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Dockerfile",
+              "RelativeDocumentMoniker": "SpendWise.Tests\\Dockerfile",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Dockerfile",
+              "RelativeToolTip": "SpendWise.Tests\\Dockerfile",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-17T15:29:54.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Dockerfile",
+              "RelativeDocumentMoniker": "SpendWise.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Dockerfile",
+              "RelativeToolTip": "SpendWise.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-17T15:29:26.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "SpendWise.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "SpendWise.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:24:58.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SpendWise.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "SpendWise.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:22:08.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SpendWise.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "SpendWise.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:21:54.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BudgetControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Controllers\\BudgetControllerTests.cs",
+              "RelativeDocumentMoniker": "SpendWise.Tests\\Controllers\\BudgetControllerTests.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Controllers\\BudgetControllerTests.cs",
+              "RelativeToolTip": "SpendWise.Tests\\Controllers\\BudgetControllerTests.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:20:03.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "SpendWise.Tests\\Services\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeToolTip": "SpendWise.Tests\\Services\\AuthServiceTests.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAowJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:19:21.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BudgetType.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Enums\\BudgetType.cs",
+              "RelativeDocumentMoniker": "SpendWise.Domain\\Enums\\BudgetType.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Enums\\BudgetType.cs",
+              "RelativeToolTip": "SpendWise.Domain\\Enums\\BudgetType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:58:02.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SpendWise.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "SpendWise.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:57:56.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BudgetItem.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\BudgetItem.cs",
+              "RelativeDocumentMoniker": "SpendWise.Domain\\Entities\\BudgetItem.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Domain\\Entities\\BudgetItem.cs",
+              "RelativeToolTip": "SpendWise.Domain\\Entities\\BudgetItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:57:50.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\UserDTOs.cs",
+              "RelativeDocumentMoniker": "SpendWise.Application\\DTOs\\UserDTOs.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\UserDTOs.cs",
+              "RelativeToolTip": "SpendWise.Application\\DTOs\\UserDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:57:33.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BudgetItemDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\BudgetItemDTOs.cs",
+              "RelativeDocumentMoniker": "SpendWise.Application\\DTOs\\BudgetItemDTOs.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.Application\\DTOs\\BudgetItemDTOs.cs",
+              "RelativeToolTip": "SpendWise.Application\\DTOs\\BudgetItemDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:57:24.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BudgetController.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\BudgetController.cs",
+              "RelativeDocumentMoniker": "SpendWise.API\\Controllers\\BudgetController.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\BudgetController.cs",
+              "RelativeToolTip": "SpendWise.API\\Controllers\\BudgetController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:57:08.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SpendWise.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ORDINATEUR\\Downloads\\SpendWise - Copie\\SpendWise.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SpendWise.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:56:51.961Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

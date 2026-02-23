@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SpendWise.API",
+    "\\SpendWise.Application",
+    "\\SpendWise.Domain",
+    "\\SpendWise.Domain\\Enums",
+    "\\SpendWise.Infrastructure",
+    "\\SpendWise.Infrastructure\\Data",
+    "\\SpendWise.Tests",
+    "\\SpendWise.Tests\\Controllers",
+    "\\SpendWise.Tests\\Services"
+  ],
+  "SelectedNode": "\\SpendWise.API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
